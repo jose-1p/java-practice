@@ -1,0 +1,11 @@
+import methodhiding.Child;
+import methodhiding.Parent;
+
+//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
+// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
+public class Main {
+    public static void main(String[] args) {
+        Parent p = new Child();
+        p.test(); // method hiding
+    }
+}
